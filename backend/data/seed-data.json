@@ -1,0 +1,202 @@
+[
+  {
+    "product_category": "Electronics",
+    "country": "United States",
+    "requirement_name": "FCC Equipment Authorization (Part 15)",
+    "requirement_description": "Devices that emit radio frequency energy (intentional or unintentional radiators) must go through FCC equipment authorization (Certification, Supplier's Declaration of Conformity, or Verification depending on device class) before being marketed or imported into the US.",
+    "regulatory_body": "Federal Communications Commission (FCC)",
+    "source_url": "https://www.fcc.gov/oet/ea/",
+    "mandatory_or_recommended": "Mandatory",
+    "last_verified_date": "2026-08-19"
+  },
+  {
+    "product_category": "Electronics",
+    "country": "United States",
+    "requirement_name": "ENERGY STAR Certification",
+    "requirement_description": "Voluntary program for energy-efficient electronics. Not legally required to sell, but often expected by large retailers and government purchasers, and enables use of the ENERGY STAR label.",
+    "regulatory_body": "US Environmental Protection Agency (EPA)",
+    "source_url": "https://www.energystar.gov/products",
+    "mandatory_or_recommended": "Recommended",
+    "last_verified_date": "2026-08-19"
+  },
+  {
+    "product_category": "Electronics",
+    "country": "Canada",
+    "requirement_name": "ISED Radio Equipment Certification",
+    "requirement_description": "Radio apparatus and devices that intentionally or unintentionally emit RF energy must be certified or comply with Radio Standards Specifications (RSS) issued by Innovation, Science and Economic Development Canada before being sold in Canada.",
+    "regulatory_body": "Innovation, Science and Economic Development Canada (ISED)",
+    "source_url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/radio-equipment-certification",
+    "mandatory_or_recommended": "Mandatory",
+    "last_verified_date": "2026-08-19"
+  },
+  {
+    "product_category": "Electronics",
+    "country": "Canada",
+    "requirement_name": "Electrical Safety Certification (CSA / provincial approval)",
+    "requirement_description": "Electrical products sold in Canada generally must bear a certification mark from an accredited certification body (e.g. CSA Group) recognized by the provincial/territorial electrical safety authority before sale.",
+    "regulatory_body": "Provincial/Territorial Electrical Safety Authorities",
+    "source_url": "https://www.csagroup.org/services/testing-certification/",
+    "mandatory_or_recommended": "Mandatory",
+    "last_verified_date": "2026-08-19"
+  },
+  {
+    "product_category": "Electronics",
+    "country": "United Kingdom",
+    "requirement_name": "UKCA Marking",
+    "requirement_description": "Most electronic and electrical goods placed on the Great Britain market must carry the UKCA (UK Conformity Assessed) mark, demonstrating conformity with applicable UK product safety regulations. CE marking may still be accepted for some goods under transitional arrangements — check current guidance.",
+    "regulatory_body": "Office for Product Safety and Standards (OPSS)",
+    "source_url": "https://www.gov.uk/guidance/using-the-ukca-marking",
+    "mandatory_or_recommended": "Mandatory",
+    "last_verified_date": "2026-08-19"
+  },
+  {
+    "product_category": "Electronics",
+    "country": "United Kingdom",
+    "requirement_name": "Radio Equipment Regulations 2017",
+    "requirement_description": "Radio equipment (Wi-Fi, Bluetooth, cellular, etc.) must meet essential requirements for health/safety, EMC, and efficient spectrum use, and undergo the relevant conformity assessment before being placed on the market.",
+    "regulatory_body": "Office of Communications (Ofcom) / OPSS",
+    "source_url": "https://www.gov.uk/guidance/radio-equipment-regulations",
+    "mandatory_or_recommended": "Mandatory",
+    "last_verified_date": "2026-08-19"
+  },
+  {
+    "product_category": "Electronics",
+    "country": "Germany",
+    "requirement_name": "CE Marking",
+    "requirement_description": "Electronic products must meet applicable EU directives (e.g. Low Voltage Directive, EMC Directive, Radio Equipment Directive) and carry the CE mark before being placed on the EU market, including Germany.",
+    "regulatory_body": "European Commission",
+    "source_url": "https://single-market-economy.ec.europa.eu/single-market/ce-marking_en",
+    "mandatory_or_recommended": "Mandatory",
+    "last_verified_date": "2026-08-19"
+  },
+  {
+    "product_category": "Electronics",
+    "country": "Germany",
+    "requirement_name": "RoHS Directive Compliance (2011/65/EU)",
+    "requirement_description": "Electronic and electrical equipment must restrict the use of specified hazardous substances (lead, mercury, cadmium, certain flame retardants, etc.) under the RoHS Directive.",
+    "regulatory_body": "European Commission",
+    "source_url": "https://environment.ec.europa.eu/topics/waste-and-recycling/rohs-directive_en",
+    "mandatory_or_recommended": "Mandatory",
+    "last_verified_date": "2026-08-19"
+  },
+  {
+    "product_category": "Electronics",
+    "country": "Germany",
+    "requirement_name": "WEEE Directive Registration",
+    "requirement_description": "Producers of electrical and electronic equipment must register with a national WEEE (Waste Electrical and Electronic Equipment) compliance scheme and fund take-back/recycling obligations. In Germany this is administered via the Stiftung EAR register.",
+    "regulatory_body": "European Commission / Stiftung Elektro-Altgeräte Register (EAR)",
+    "source_url": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-electrical-and-electronic-equipment-weee_en",
+    "mandatory_or_recommended": "Mandatory",
+    "last_verified_date": "2026-08-19"
+  },
+  {
+    "product_category": "Toys",
+    "country": "United States",
+    "requirement_name": "Consumer Product Safety Improvement Act (CPSIA) Compliance",
+    "requirement_description": "Toys must comply with federal limits on lead and phthalates, pass third-party testing at a CPSC-accepted lab, and carry a Children's Product Certificate and permanent tracking label.",
+    "regulatory_body": "Consumer Product Safety Commission (CPSC)",
+    "source_url": "https://www.cpsc.gov/Regulations-Laws--Standards/Statutes/The-Consumer-Product-Safety-Improvement-Act",
+    "mandatory_or_recommended": "Mandatory",
+    "last_verified_date": "2026-08-19"
+  },
+  {
+    "product_category": "Toys",
+    "country": "United States",
+    "requirement_name": "ASTM F963 Toy Safety Standard",
+    "requirement_description": "ASTM F963 is a mandatory federal standard (incorporated by CPSIA) covering mechanical/physical hazards, flammability, and chemical requirements for toys sold in the US.",
+    "regulatory_body": "Consumer Product Safety Commission (CPSC)",
+    "source_url": "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Toy-Safety",
+    "mandatory_or_recommended": "Mandatory",
+    "last_verified_date": "2026-08-19"
+  },
+  {
+    "product_category": "Toys",
+    "country": "Canada",
+    "requirement_name": "Canada Consumer Product Safety Act - Toys Regulations",
+    "requirement_description": "Toys sold in Canada must comply with the Toys Regulations under the Canada Consumer Product Safety Act, covering mechanical hazards, flammability, and limits on toxic substances such as lead and phthalates.",
+    "regulatory_body": "Health Canada",
+    "source_url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/toys-children-products.html",
+    "mandatory_or_recommended": "Mandatory",
+    "last_verified_date": "2026-08-19"
+  },
+  {
+    "product_category": "Toys",
+    "country": "United Kingdom",
+    "requirement_name": "Toys (Safety) Regulations 2011",
+    "requirement_description": "Toys placed on the Great Britain market must meet essential safety requirements (mechanical, chemical, flammability, hygiene, radioactivity) and carry the UKCA mark, with a technical file and Declaration of Conformity maintained by the responsible person.",
+    "regulatory_body": "Office for Product Safety and Standards (OPSS)",
+    "source_url": "https://www.gov.uk/guidance/toy-safety",
+    "mandatory_or_recommended": "Mandatory",
+    "last_verified_date": "2026-08-19"
+  },
+  {
+    "product_category": "Toys",
+    "country": "Germany",
+    "requirement_name": "EU Toy Safety Directive (2009/48/EC)",
+    "requirement_description": "Toys placed on the EU market, including Germany, must meet essential safety requirements covering physical, chemical, and flammability hazards, undergo conformity assessment, and carry the CE mark.",
+    "regulatory_body": "European Commission",
+    "source_url": "https://single-market-economy.ec.europa.eu/sectors/toys_en",
+    "mandatory_or_recommended": "Mandatory",
+    "last_verified_date": "2026-08-19"
+  },
+  {
+    "product_category": "Cosmetics",
+    "country": "United States",
+    "requirement_name": "MoCRA Facility Registration & Product Listing",
+    "requirement_description": "Under the Modernization of Cosmetics Regulation Act (MoCRA), cosmetic facilities must register with the FDA and each product must be listed, with a designated US agent for foreign facilities and safety substantiation on file.",
+    "regulatory_body": "Food and Drug Administration (FDA)",
+    "source_url": "https://www.fda.gov/cosmetics",
+    "mandatory_or_recommended": "Mandatory",
+    "last_verified_date": "2026-08-19"
+  },
+  {
+    "product_category": "Cosmetics",
+    "country": "United States",
+    "requirement_name": "Cosmetic Labeling Requirements (FPLA / FDA)",
+    "requirement_description": "Cosmetic labels must include an ingredient declaration, net quantity, and identity statement per the Fair Packaging and Labeling Act and FDA cosmetic labeling regulations.",
+    "regulatory_body": "Food and Drug Administration (FDA)",
+    "source_url": "https://www.fda.gov/cosmetics/cosmetics-labeling-regulations",
+    "mandatory_or_recommended": "Mandatory",
+    "last_verified_date": "2026-08-19"
+  },
+  {
+    "product_category": "Cosmetics",
+    "country": "Canada",
+    "requirement_name": "Cosmetic Notification Form (CNF)",
+    "requirement_description": "Manufacturers/importers must notify Health Canada within 10 days of first sale using the Cosmetic Notification Form, listing the product's ingredients and function under the Food and Drugs Act / Cosmetic Regulations.",
+    "regulatory_body": "Health Canada",
+    "source_url": "https://www.canada.ca/en/health-canada/services/cosmetics.html",
+    "mandatory_or_recommended": "Mandatory",
+    "last_verified_date": "2026-08-19"
+  },
+  {
+    "product_category": "Cosmetics",
+    "country": "United Kingdom",
+    "requirement_name": "UK Cosmetic Products Regulations - Responsible Person & SCPN Notification",
+    "requirement_description": "Cosmetics sold in Great Britain must have a named Responsible Person, a Cosmetic Product Safety Report, and be notified via the Submit Cosmetic Product Notifications (SCPN) portal before sale.",
+    "regulatory_body": "Office for Product Safety and Standards (OPSS)",
+    "source_url": "https://www.gov.uk/guidance/cosmetic-products-regulations-uk",
+    "mandatory_or_recommended": "Mandatory",
+    "last_verified_date": "2026-08-19"
+  },
+  {
+    "product_category": "Cosmetics",
+    "country": "Germany",
+    "requirement_name": "EU Cosmetics Regulation (EC) No 1223/2009",
+    "requirement_description": "Cosmetics placed on the EU market, including Germany, require a named Responsible Person, a Cosmetic Product Safety Report, and notification via the Cosmetic Products Notification Portal (CPNP) before sale.",
+    "regulatory_body": "European Commission",
+    "source_url": "https://single-market-economy.ec.europa.eu/sectors/cosmetics_en",
+    "mandatory_or_recommended": "Mandatory",
+    "last_verified_date": "2026-08-19"
+  },
+  {
+    "product_category": "Cosmetics",
+    "country": "Germany",
+    "requirement_name": "REACH Regulation - Restricted Substances",
+    "requirement_description": "Cosmetic ingredients are also subject to REACH restrictions on certain chemical substances (in addition to the EU Cosmetics Regulation's own substance rules), administered by ECHA.",
+    "regulatory_body": "European Chemicals Agency (ECHA)",
+    "source_url": "https://echa.europa.eu/regulations/reach/understanding-reach",
+    "mandatory_or_recommended": "Mandatory",
+    "last_verified_date": "2026-08-19"
+  }
+]
