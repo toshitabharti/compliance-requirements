@@ -16,18 +16,21 @@ before(async () => {
   if (fs.existsSync(TEST_DB_PATH)) fs.unlinkSync(TEST_DB_PATH);
 
   const { db } = await import('../src/db.js');
+  const { isManualOnly } = await import('../src/blocked-hosts.js');
   const seedData = JSON.parse(
     fs.readFileSync(path.join(__dirname, '..', 'data', 'seed-data.json'), 'utf-8')
   );
   const insert = db.prepare(`
     INSERT INTO requirements
       (product_category, country, requirement_name, requirement_description,
-       regulatory_body, source_url, mandatory_or_recommended, last_verified_date)
+       regulatory_body, source_url, mandatory_or_recommended, last_verified_date, fetch_status)
     VALUES
       (@product_category, @country, @requirement_name, @requirement_description,
-       @regulatory_body, @source_url, @mandatory_or_recommended, @last_verified_date)
+       @regulatory_body, @source_url, @mandatory_or_recommended, @last_verified_date, @fetch_status)
   `);
-  for (const row of seedData) insert.run(row);
+  for (const row of seedData) {
+    insert.run({ ...row, fetch_status: isManualOnly(row.source_url) ? 'manual_only' : 'automated' });
+  }
 
   const express = (await import('express')).default;
   const cors = (await import('cors')).default;

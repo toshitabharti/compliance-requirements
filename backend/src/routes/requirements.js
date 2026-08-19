@@ -11,7 +11,7 @@ const listCountries = db.prepare(
 );
 const findRequirements = db.prepare(`
   SELECT id, product_category, country, requirement_name, requirement_description,
-         regulatory_body, source_url, mandatory_or_recommended, last_verified_date
+         regulatory_body, source_url, mandatory_or_recommended, last_verified_date, fetch_status
   FROM requirements
   WHERE product_category = ? AND country = ?
   ORDER BY mandatory_or_recommended ASC, requirement_name ASC

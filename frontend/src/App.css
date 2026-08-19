@@ -35,6 +35,61 @@ header h1 {
   margin-top: 0;
 }
 
+.view-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.view-tabs button {
+  padding: 0.45rem 1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  background: white;
+  color: #444;
+  border: 1px solid #dcdce0;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.view-tabs button.active {
+  background: #2b57d9;
+  color: white;
+  border-color: #2b57d9;
+}
+
+.review-queue h2 {
+  font-size: 1.15rem;
+}
+
+.review-actions {
+  display: flex;
+  gap: 0.5rem;
+  white-space: nowrap;
+}
+
+.review-actions button {
+  padding: 0.35rem 0.75rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: #1f8a4c;
+  color: white;
+}
+
+.review-actions button.secondary {
+  background: white;
+  color: #555;
+  border: 1px solid #ccc;
+}
+
+.review-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
 .search-form {
   display: flex;
   flex-wrap: wrap;
@@ -136,4 +191,14 @@ tr:last-child td {
 .badge.recommended {
   background: #e8f0fe;
   color: #1a4fb4;
+}
+
+.badge.fetch-automated {
+  background: #e6f4ea;
+  color: #1e7a3d;
+}
+
+.badge.fetch-manual-only {
+  background: #f1f1f3;
+  color: #5a5a63;
 }
