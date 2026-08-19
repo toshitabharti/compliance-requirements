@@ -1,4 +1,15 @@
-# Cross-Border Compliance Requirements Tool (v1 / MVP)
+# Compliance & Trademark Research Tools
+
+This repo hosts two independent v1/MVP tools, each built from its own PRD:
+
+- **[Cross-Border Compliance Requirements Tool](#cross-border-compliance-requirements-tool-v1--mvp)**
+  (`backend/`, `frontend/`) — documented below.
+- **[Brand Trademark Search Tool (US + UK)](trademark-search/README.md)**
+  (`trademark-search/`) — see its own README for stack, API, and data-access status.
+
+---
+
+## Cross-Border Compliance Requirements Tool (v1 / MVP)
 
 Lets a seller pick a product category and a destination country and get back a
 sourced, consolidated list of applicable compliance requirements. Built per
