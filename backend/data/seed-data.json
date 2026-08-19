@@ -5,7 +5,7 @@
     "requirement_name": "FCC Equipment Authorization (Part 15)",
     "requirement_description": "Devices that emit radio frequency energy (intentional or unintentional radiators) must go through FCC equipment authorization (Certification, Supplier's Declaration of Conformity, or Verification depending on device class) before being marketed or imported into the US.",
     "regulatory_body": "Federal Communications Commission (FCC)",
-    "source_url": "https://www.fcc.gov/oet/ea/",
+    "source_url": "https://www.fcc.gov/engineering-technology/laboratory-division/general/equipment-authorization",
     "mandatory_or_recommended": "Mandatory",
     "last_verified_date": "2026-08-19"
   },
@@ -25,7 +25,7 @@
     "requirement_name": "ISED Radio Equipment Certification",
     "requirement_description": "Radio apparatus and devices that intentionally or unintentionally emit RF energy must be certified or comply with Radio Standards Specifications (RSS) issued by Innovation, Science and Economic Development Canada before being sold in Canada.",
     "regulatory_body": "Innovation, Science and Economic Development Canada (ISED)",
-    "source_url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/radio-equipment-certification",
+    "source_url": "https://ised-isde.canada.ca/site/certification-engineering-bureau/en/wireless-program",
     "mandatory_or_recommended": "Mandatory",
     "last_verified_date": "2026-08-19"
   },
@@ -35,7 +35,7 @@
     "requirement_name": "Electrical Safety Certification (CSA / provincial approval)",
     "requirement_description": "Electrical products sold in Canada generally must bear a certification mark from an accredited certification body (e.g. CSA Group) recognized by the provincial/territorial electrical safety authority before sale.",
     "regulatory_body": "Provincial/Territorial Electrical Safety Authorities",
-    "source_url": "https://www.csagroup.org/services/testing-certification/",
+    "source_url": "https://www.csagroup.org/testing-certification/certification/",
     "mandatory_or_recommended": "Mandatory",
     "last_verified_date": "2026-08-19"
   },
@@ -55,7 +55,7 @@
     "requirement_name": "Radio Equipment Regulations 2017",
     "requirement_description": "Radio equipment (Wi-Fi, Bluetooth, cellular, etc.) must meet essential requirements for health/safety, EMC, and efficient spectrum use, and undergo the relevant conformity assessment before being placed on the market.",
     "regulatory_body": "Office of Communications (Ofcom) / OPSS",
-    "source_url": "https://www.gov.uk/guidance/radio-equipment-regulations",
+    "source_url": "https://www.gov.uk/government/publications/radio-equipment-regulations-2017",
     "mandatory_or_recommended": "Mandatory",
     "last_verified_date": "2026-08-19"
   },
@@ -115,7 +115,7 @@
     "requirement_name": "Canada Consumer Product Safety Act - Toys Regulations",
     "requirement_description": "Toys sold in Canada must comply with the Toys Regulations under the Canada Consumer Product Safety Act, covering mechanical hazards, flammability, and limits on toxic substances such as lead and phthalates.",
     "regulatory_body": "Health Canada",
-    "source_url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/toys-children-products.html",
+    "source_url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/industry-guide-safety-requirements-children-toys-related-products-summary.html",
     "mandatory_or_recommended": "Mandatory",
     "last_verified_date": "2026-08-19"
   },
@@ -123,9 +123,9 @@
     "product_category": "Toys",
     "country": "United Kingdom",
     "requirement_name": "Toys (Safety) Regulations 2011",
-    "requirement_description": "Toys placed on the Great Britain market must meet essential safety requirements (mechanical, chemical, flammability, hygiene, radioactivity) and carry the UKCA mark, with a technical file and Declaration of Conformity maintained by the responsible person.",
+    "requirement_description": "Toys placed on the Great Britain market must meet essential safety requirements (mechanical, chemical, flammability, hygiene, radioactivity) and carry the UKCA mark, with a technical file and Declaration of Conformity maintained by the manufacturer or their authorised representative.",
     "regulatory_body": "Office for Product Safety and Standards (OPSS)",
-    "source_url": "https://www.gov.uk/guidance/toy-safety",
+    "source_url": "https://www.gov.uk/government/publications/toys-safety-regulations-2011",
     "mandatory_or_recommended": "Mandatory",
     "last_verified_date": "2026-08-19"
   },
@@ -145,7 +145,7 @@
     "requirement_name": "MoCRA Facility Registration & Product Listing",
     "requirement_description": "Under the Modernization of Cosmetics Regulation Act (MoCRA), cosmetic facilities must register with the FDA and each product must be listed, with a designated US agent for foreign facilities and safety substantiation on file.",
     "regulatory_body": "Food and Drug Administration (FDA)",
-    "source_url": "https://www.fda.gov/cosmetics",
+    "source_url": "https://www.fda.gov/cosmetics/registration-listing-cosmetic-product-facilities-and-products/cosmetics-direct",
     "mandatory_or_recommended": "Mandatory",
     "last_verified_date": "2026-08-19"
   },
@@ -155,7 +155,7 @@
     "requirement_name": "Cosmetic Labeling Requirements (FPLA / FDA)",
     "requirement_description": "Cosmetic labels must include an ingredient declaration, net quantity, and identity statement per the Fair Packaging and Labeling Act and FDA cosmetic labeling regulations.",
     "regulatory_body": "Food and Drug Administration (FDA)",
-    "source_url": "https://www.fda.gov/cosmetics/cosmetics-labeling-regulations",
+    "source_url": "https://www.fda.gov/cosmetics/cosmetics-labeling-regulations/summary-cosmetics-labeling-requirements",
     "mandatory_or_recommended": "Mandatory",
     "last_verified_date": "2026-08-19"
   },
@@ -175,7 +175,7 @@
     "requirement_name": "UK Cosmetic Products Regulations - Responsible Person & SCPN Notification",
     "requirement_description": "Cosmetics sold in Great Britain must have a named Responsible Person, a Cosmetic Product Safety Report, and be notified via the Submit Cosmetic Product Notifications (SCPN) portal before sale.",
     "regulatory_body": "Office for Product Safety and Standards (OPSS)",
-    "source_url": "https://www.gov.uk/guidance/cosmetic-products-regulations-uk",
+    "source_url": "https://submit.cosmetic-product-notifications.service.gov.uk/",
     "mandatory_or_recommended": "Mandatory",
     "last_verified_date": "2026-08-19"
   },

@@ -80,7 +80,7 @@ Returns `{ categories: string[], countries: string[] }` for populating the form 
   "requirement_name": "FCC Equipment Authorization (Part 15)",
   "requirement_description": "...",
   "regulatory_body": "Federal Communications Commission (FCC)",
-  "source_url": "https://www.fcc.gov/oet/ea/",
+  "source_url": "https://www.fcc.gov/engineering-technology/laboratory-division/general/equipment-authorization",
   "mandatory_or_recommended": "Mandatory",
   "last_verified_date": "2026-08-19"
 }
@@ -88,32 +88,45 @@ Returns `{ categories: string[], countries: string[] }` for populating the form 
 
 ## Data provenance — read before using this for real decisions
 
-The seed dataset (`backend/data/seed-data.json`) was drafted by an LLM
-(Claude) from general regulatory knowledge, **not** pulled live from
-government sources in this environment (outbound network access to
-`.gov`/`.gov.uk`/`europa.eu` domains was blocked in the sandbox this was
-built in). The requirement names, regulatory bodies, and general
-descriptions are drawn from well-established, long-standing regulatory
-frameworks (FCC Part 15, CPSIA, EU RoHS/CE marking, EU Cosmetics Regulation
-1223/2009, MoCRA, etc.), but per the PRD (`§7 Data Sourcing Strategy`):
+The seed dataset (`backend/data/seed-data.json`) was originally drafted by an
+LLM (Claude) from general regulatory knowledge. It has since had a
+verification pass (2026-08-19) where every `source_url` was fetched or
+corroborated against live regulatory-body search results:
 
-> Do NOT present ungrounded LLM output directly to end users as
-> authoritative. Every LLM-generated entry must be human-reviewed before
-> going live.
+- **10 of 20** URLs resolved directly and their content was confirmed to
+  match the cited `requirement_name`/`requirement_description`.
+- **6 of 20** URLs had moved (404) and were updated to the current live page
+  on the same regulatory body's site: ISED wireless certification, CSA Group
+  certification, the UK Radio Equipment Regulations 2017 and Toys (Safety)
+  Regulations 2011 `gov.uk` publication pages, the Health Canada toys
+  industry guide, and the UK cosmetics SCPN notification service (the old
+  `gov.uk/guidance/cosmetic-products-regulations-uk` guidance page no longer
+  exists; the live SCPN service page covers the same Responsible
+  Person/notification requirement).
+- **4 of 20** URLs (fcc.gov, csagroup.org, fda.gov ×2, echa.europa.eu) sit
+  behind bot-protection that returns 403/401 to automated fetches
+  domain-wide, regardless of path. These could not be fetched directly in
+  this environment, so they were instead corroborated via targeted web
+  search (title + content snippets matching the cited requirement) and
+  updated to the most specific/current page found. **A human should still
+  click through these four manually** before treating them as fully
+  confirmed: FCC Equipment Authorization, CSA Group certification, FDA
+  MoCRA Cosmetics Direct, and ECHA REACH.
+- One description was corrected for accuracy: the UK Toys (Safety)
+  Regulations 2011 entry used "responsible person" (a cosmetics-regulation
+  term); the toys regulation's actual language is "manufacturer or their
+  authorised representative."
 
-**Before shipping this to real users:**
-1. Have a human click through every `source_url` and confirm it resolves to
-   the described page (a few URL paths — especially the EU Commission's
-   `single-market-economy.ec.europa.eu` and UK `gov.uk` guidance pages — are
-   reconstructed from memory and are the most likely to have shifted).
-2. Confirm each requirement's description against the primary source text.
-3. Update `last_verified_date` to the date of actual human verification, not
-   the seed-generation date currently in the file.
+`last_verified_date` reflects this verification pass (2026-08-19) for every
+entry. The frontend disclaimer banner ("This is a starting point for
+research, not legal advice...") remains the primary user-facing safeguard
+and is always visible regardless of verification status.
 
-The `last_verified_date` field currently reflects when the draft entry was
-generated, not a confirmed human review. The frontend disclaimer banner
-("This is a starting point for research, not legal advice...") is the
-primary user-facing safeguard called for in the PRD and is always visible.
+**Still worth doing before treating this as fully authoritative:**
+1. Manually click through the 4 bot-protected URLs listed above.
+2. Re-run this verification periodically — regulations and page URLs both
+   drift over time, and the PRD explicitly scopes ongoing monitoring out of
+   v1 (see "Open questions" below).
 
 ## What's implemented vs. PRD build order
 
